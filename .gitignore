@@ -1,3 +1,5 @@
 node_modules/
 .env
 *.log
+minikube-linux-amd64
+kubectl
