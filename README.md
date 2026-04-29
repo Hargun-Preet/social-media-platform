@@ -1,4 +1,6 @@
 # 🌐 Social Media Platform — Microservices Project
+> **Course:** Cloud and Edge Computing | **Institute:** IIIT-Allahabad
+
 ![Node.js](https://img.shields.io/badge/Node.js-18-green?logo=node.js)
 ![Docker](https://img.shields.io/badge/Docker-Compose-blue?logo=docker)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-Minikube-326CE5?logo=kubernetes)
